@@ -1,0 +1,76 @@
+{
+  "number": 2,
+  "park_day": 1,
+  "mood": "lively",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "slip"
+    },
+    {
+      "type": "Paper",
+      "value": "brown-black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "shaggy"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "green"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "bent"
+    },
+    {
+      "type": "Ruff",
+      "value": "heavy"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "round"
+    },
+    {
+      "type": "Frame",
+      "value": "peeking"
+    },
+    {
+      "type": "Brow",
+      "value": "scowl"
+    }
+  ],
+  "line": "A cat's face, drawn larger and busier than I usually bother with. The line slipped at the chin. I kept it.",
+  "content_hash": "0x2a800c7650e7dceb14fccf00e05349580378e4c7fb300844cbbd9006a743a91d",
+  "made_at": "2026-12-21T18:39:48.718Z",
+  "published_at": "2026-12-21T20:08:38.000Z"
+}
