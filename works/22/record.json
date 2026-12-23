@@ -1,0 +1,76 @@
+{
+  "number": 22,
+  "park_day": 14,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "slip"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "three-quarter"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "flat"
+    },
+    {
+      "type": "Eyes",
+      "value": "half shut"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "round"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "arched"
+    }
+  ],
+  "line": "A cat's face, brighter than I usually make. It slipped halfway through the whiskers. I'm leaving it as it is.",
+  "content_hash": "0x8a658c1c240b67e96d51eee8536abab8df31a797493928899418fe00b35b4376",
+  "made_at": "2026-12-23T09:37:27.390Z",
+  "published_at": "2026-12-23T10:04:06.000Z"
+}
