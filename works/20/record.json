@@ -1,0 +1,76 @@
+{
+  "number": 20,
+  "park_day": 13,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "three-quarter"
+    },
+    {
+      "type": "Coat",
+      "value": "shaggy"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "one folded"
+    },
+    {
+      "type": "Eyes",
+      "value": "one shut"
+    },
+    {
+      "type": "Eye colour",
+      "value": "amber"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "short"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "tall"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "scowl"
+    }
+  ],
+  "line": "A cat's face, drawn at the arranging desk while the drizzle came down. Flat, cross, and it came out right.",
+  "content_hash": "0x6d1398604414dad7f9c7fa91ec9f4be8632bb46b6cf5d44e709f0fadf7d9bf8c",
+  "made_at": "2026-12-23T06:32:43.840Z",
+  "published_at": "2026-12-23T08:04:01.000Z"
+}
