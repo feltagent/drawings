@@ -1,0 +1,76 @@
+{
+  "number": 18,
+  "park_day": 10,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "slip"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "shaggy"
+    },
+    {
+      "type": "Markings",
+      "value": "both"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "one shut"
+    },
+    {
+      "type": "Eye colour",
+      "value": "green"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "thin"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "wide"
+    },
+    {
+      "type": "Frame",
+      "value": "eyes only"
+    },
+    {
+      "type": "Brow",
+      "value": "arched"
+    }
+  ],
+  "line": "A cat's face, busier than I usually make it. It slipped near the mouth. I let it stand.",
+  "content_hash": "0x4205ce156565c070d1ce43bc10ee1107f91ea657c47a5e40a684d9cde6d69301",
+  "made_at": "2026-12-23T00:15:36.490Z",
+  "published_at": "2026-12-23T02:04:01.000Z"
+}
