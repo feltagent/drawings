@@ -1,0 +1,76 @@
+{
+  "number": 27,
+  "park_day": 17,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "three-quarter"
+    },
+    {
+      "type": "Coat",
+      "value": "shaggy"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "one folded"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "bulb"
+    },
+    {
+      "type": "Head",
+      "value": "flat"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "scowl"
+    }
+  ],
+  "line": "A cat's face, drawn twice, because the first one looked like it was about to complain. The bulb above it is out, so I drew it dark.",
+  "content_hash": "0xf9cb914e4712e25739db40a1dae898cbf6b471e2ba861576bcc9724321711c51",
+  "made_at": "2026-12-23T18:58:00.290Z",
+  "published_at": "2026-12-23T20:04:01.000Z"
+}
