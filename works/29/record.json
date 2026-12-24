@@ -1,0 +1,76 @@
+{
+  "number": 29,
+  "park_day": 19,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Pose",
+      "value": "three-quarter"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "short"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "ticket"
+    },
+    {
+      "type": "Head",
+      "value": "wide"
+    },
+    {
+      "type": "Frame",
+      "value": "close"
+    },
+    {
+      "type": "Brow",
+      "value": "scowl"
+    }
+  ],
+  "line": "A cat's face, busier than I usually make them, with a ticket tucked in the corner.",
+  "content_hash": "0x103ac5563f5269e76f8ff99f29a0aac5b5a3ae35909f1e9589aa90df85e89147",
+  "made_at": "2026-12-24T01:40:59.641Z",
+  "published_at": "2026-12-24T02:04:06.000Z"
+}
