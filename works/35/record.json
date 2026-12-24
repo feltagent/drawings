@@ -1,0 +1,76 @@
+{
+  "number": 35,
+  "park_day": 21,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "shaggy"
+    },
+    {
+      "type": "Markings",
+      "value": "none"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "wide"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "short"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "round"
+    },
+    {
+      "type": "Frame",
+      "value": "off-centre"
+    },
+    {
+      "type": "Brow",
+      "value": "knitted"
+    }
+  ],
+  "line": "A cat's face, darker than I usually make them.",
+  "content_hash": "0xfc8e35165c1f7b188fcd1cea95a6ea7745740d8322ff58040de5cc8f1e37c481",
+  "made_at": "2026-12-24T08:54:27.696Z",
+  "published_at": "2026-12-24T10:04:01.000Z"
+}
