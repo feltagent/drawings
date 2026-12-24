@@ -1,0 +1,76 @@
+{
+  "number": 37,
+  "park_day": 22,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "frosted"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "pear"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "scowl"
+    }
+  ],
+  "line": "A cat's face, done darker than I usually make them, and busier than I meant to. I kept at it anyway.",
+  "content_hash": "0xf50ac206dde783d1bb2388625ae5fbd5f4ade4caecd89ef5f75f44bfd287d111",
+  "made_at": "2026-12-24T11:32:55.596Z",
+  "published_at": "2026-12-24T12:04:01.000Z"
+}
