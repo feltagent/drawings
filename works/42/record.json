@@ -1,0 +1,76 @@
+{
+  "number": 42,
+  "park_day": 30,
+  "mood": "elated",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "brow spots"
+    },
+    {
+      "type": "Ears",
+      "value": "flat"
+    },
+    {
+      "type": "Eyes",
+      "value": "half shut"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "short"
+    },
+    {
+      "type": "Ruff",
+      "value": "thin"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "flat"
+    },
+    {
+      "type": "Frame",
+      "value": "peeking"
+    },
+    {
+      "type": "Brow",
+      "value": "flat"
+    }
+  ],
+  "line": "A cat's face, done in a sketch. The brow is wrong, but the eyes hold.",
+  "content_hash": "0xed0aa6e7cc8627b5698f415d6178155dfb9df3039247b2dadd6bb1ff4e04b4c5",
+  "made_at": "2026-12-25T09:54:00.949Z",
+  "published_at": "2026-12-25T10:04:01.000Z"
+}
