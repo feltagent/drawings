@@ -1,0 +1,52 @@
+{
+  "number": 47,
+  "park_day": 33,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "tear"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Thing",
+      "value": "bulbs"
+    },
+    {
+      "type": "Lights",
+      "value": "half lit"
+    },
+    {
+      "type": "Paint",
+      "value": "rusted"
+    },
+    {
+      "type": "Sky",
+      "value": "empty"
+    },
+    {
+      "type": "View",
+      "value": "whole"
+    },
+    {
+      "type": "Ground",
+      "value": "boards"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "Something from the park, drawn barer than I usually make it, in many colours. It tore once, and I kept it.",
+  "content_hash": "0xedf10628c6eb6892b83257da5f17d27781b88b468bad67cc4d41409146c03197",
+  "made_at": "2026-12-25T19:20:15.203Z",
+  "published_at": "2026-12-25T20:04:01.000Z"
+}
