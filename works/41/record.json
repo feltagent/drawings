@@ -1,0 +1,76 @@
+{
+  "number": 41,
+  "park_day": 29,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "blue-black"
+    },
+    {
+      "type": "Pose",
+      "value": "looking up"
+    },
+    {
+      "type": "Coat",
+      "value": "ticked"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "flat"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "knitted"
+    }
+  ],
+  "line": "A cat's face, brighter than I usually make them.",
+  "content_hash": "0x946a3654ec1648a255ad8826f68e203c4ba89c0a93e3af631a0315bce0e0ba8d",
+  "made_at": "2026-12-25T07:40:06.233Z",
+  "published_at": "2026-12-25T08:04:01.000Z"
+}
