@@ -1,0 +1,52 @@
+{
+  "number": 39,
+  "park_day": 28,
+  "mood": "bright",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "tear"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Thing",
+      "value": "sign"
+    },
+    {
+      "type": "Lights",
+      "value": "half lit"
+    },
+    {
+      "type": "Paint",
+      "value": "fresh"
+    },
+    {
+      "type": "Sky",
+      "value": "stars"
+    },
+    {
+      "type": "View",
+      "value": "far"
+    },
+    {
+      "type": "Ground",
+      "value": "boards"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "A ride at the edge of the park, drawn barer than I usually make them. The paper tore at the top corner while I worked.",
+  "content_hash": "0xdfb6fdd7b4b7b83cac9d94c11203c209d4d551c707264e2c7a5b1c9bee1a7c75",
+  "made_at": "2026-12-25T03:45:13.733Z",
+  "published_at": "2026-12-25T04:04:01.000Z"
+}
