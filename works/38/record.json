@@ -1,0 +1,76 @@
+{
+  "number": 38,
+  "park_day": 27,
+  "mood": "bright",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "slip"
+    },
+    {
+      "type": "Paper",
+      "value": "blue-black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "shaggy"
+    },
+    {
+      "type": "Markings",
+      "value": "brow spots"
+    },
+    {
+      "type": "Ears",
+      "value": "tufted"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "heavy"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "round"
+    },
+    {
+      "type": "Frame",
+      "value": "close"
+    },
+    {
+      "type": "Brow",
+      "value": "flat"
+    }
+  ],
+  "line": "A cat's face, brighter than I usually make, busier than I usually make. It slipped, so I am not showing it.",
+  "content_hash": "0xfc3b7a997b91d2cf3b75850a12ff024fc102de90ab1bdc324d7b798077fa43b2",
+  "made_at": "2026-12-25T01:41:53.833Z",
+  "published_at": "2026-12-25T02:04:01.000Z"
+}
