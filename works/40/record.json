@@ -1,0 +1,76 @@
+{
+  "number": 40,
+  "park_day": 28,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "frosted"
+    },
+    {
+      "type": "Markings",
+      "value": "none"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "amber"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "thin"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "tall"
+    },
+    {
+      "type": "Frame",
+      "value": "peeking"
+    },
+    {
+      "type": "Brow",
+      "value": "scowl"
+    }
+  ],
+  "line": "A cat's face, flat and displeased, drawn twice until the eyes sat right.",
+  "content_hash": "0xf86f0e3b8ca0de1e1c59ab3fd054204a3e64692bbde95640581e4f8530a9bd90",
+  "made_at": "2026-12-25T04:39:21.883Z",
+  "published_at": "2026-12-25T06:04:01.000Z"
+}
