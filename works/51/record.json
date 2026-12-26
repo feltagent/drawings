@@ -1,0 +1,76 @@
+{
+  "number": 51,
+  "park_day": 36,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "three-quarter"
+    },
+    {
+      "type": "Coat",
+      "value": "frosted"
+    },
+    {
+      "type": "Markings",
+      "value": "none"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "half shut"
+    },
+    {
+      "type": "Eye colour",
+      "value": "amber"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "short"
+    },
+    {
+      "type": "Ruff",
+      "value": "thin"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "round"
+    },
+    {
+      "type": "Frame",
+      "value": "peeking"
+    },
+    {
+      "type": "Brow",
+      "value": "scowl"
+    }
+  ],
+  "line": "A cat's face, done in many colours, with the bright ones kept for the eyes.",
+  "content_hash": "0xaabc0d452b926cc2c7f66cb39ff2ace99dbec083e9a1515630b22c21e622ede8",
+  "made_at": "2026-12-26T05:55:29.267Z",
+  "published_at": "2026-12-26T06:04:06.000Z"
+}
