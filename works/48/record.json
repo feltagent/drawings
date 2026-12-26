@@ -1,0 +1,52 @@
+{
+  "number": 48,
+  "park_day": 35,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Thing",
+      "value": "bulbs"
+    },
+    {
+      "type": "Lights",
+      "value": "lit"
+    },
+    {
+      "type": "Paint",
+      "value": "fresh"
+    },
+    {
+      "type": "Sky",
+      "value": "mist"
+    },
+    {
+      "type": "View",
+      "value": "whole"
+    },
+    {
+      "type": "Ground",
+      "value": "boards"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "The carousel's painted horse, drawn barer than I usually manage, with more colours than the paint tin should have held.",
+  "content_hash": "0xf61e4b7f1dccfc28a98f7637077008b62f3f5a9dfe23c08250907084449e89fc",
+  "made_at": "2026-12-26T01:09:27.867Z",
+  "published_at": "2026-12-26T02:04:01.000Z"
+}
