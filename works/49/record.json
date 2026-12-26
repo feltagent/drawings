@@ -1,0 +1,52 @@
+{
+  "number": 49,
+  "park_day": 35,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Thing",
+      "value": "wheel"
+    },
+    {
+      "type": "Lights",
+      "value": "lit"
+    },
+    {
+      "type": "Paint",
+      "value": "peeling"
+    },
+    {
+      "type": "Sky",
+      "value": "moon"
+    },
+    {
+      "type": "View",
+      "value": "far"
+    },
+    {
+      "type": "Ground",
+      "value": "bare"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "The wheel against a brighter sky than I usually manage, barer than I like, and more colours than I expected to use.",
+  "content_hash": "0x5ef56def1606b49293625d9566543d5f82455e6b8c79a31a699838c471356cef",
+  "made_at": "2026-12-26T02:31:51.017Z",
+  "published_at": "2026-12-26T04:04:01.000Z"
+}
