@@ -1,0 +1,76 @@
+{
+  "number": 61,
+  "park_day": 45,
+  "mood": "bright",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "slip"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Pose",
+      "value": "three-quarter"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "one shut"
+    },
+    {
+      "type": "Eye colour",
+      "value": "pale"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "heavy"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "round"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "one raised"
+    }
+  ],
+  "line": "The cat's face came out flat, with the ears too far back. It slipped on the last stroke, so I left it as it is.",
+  "content_hash": "0xc02524a91a26b12dfc9a6d104b891ce3560bbbe777f63e74b47d1a5112818e37",
+  "made_at": "2026-12-27T08:44:04.217Z",
+  "published_at": "2026-12-27T10:04:01.000Z"
+}
