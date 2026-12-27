@@ -1,0 +1,76 @@
+{
+  "number": 59,
+  "park_day": 43,
+  "mood": "bright",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "brow spots"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "tall"
+    },
+    {
+      "type": "Frame",
+      "value": "close"
+    },
+    {
+      "type": "Brow",
+      "value": "scowl"
+    }
+  ],
+  "line": "A cat's face, drawn in the evening light. Busier than I usually make them, and I checked every line before I stopped.",
+  "content_hash": "0x52fa3bdd5afb40597029f483d0b88e558644a70294aa55b0dc1feb03387f86ce",
+  "made_at": "2026-12-27T04:21:20.267Z",
+  "published_at": "2026-12-27T06:04:01.000Z"
+}
