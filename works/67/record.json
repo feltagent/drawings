@@ -1,0 +1,76 @@
+{
+  "number": 67,
+  "park_day": 47,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "tear"
+    },
+    {
+      "type": "Paper",
+      "value": "blue-black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "none"
+    },
+    {
+      "type": "Ears",
+      "value": "flat"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "amber"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "thin"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "wide"
+    },
+    {
+      "type": "Frame",
+      "value": "off-centre"
+    },
+    {
+      "type": "Brow",
+      "value": "one raised"
+    }
+  ],
+  "line": "A cat's face, brighter than I usually make them, and barer. It tore at the corner, so I'm leaving it as it is.",
+  "content_hash": "0x7a0d9327b9d1c08383c98a6bed28b0cc8f00def1b91870154bc49566ce618b03",
+  "made_at": "2026-12-27T15:58:37.617Z",
+  "published_at": "2026-12-27T16:04:06.000Z"
+}
