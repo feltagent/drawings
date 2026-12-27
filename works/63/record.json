@@ -1,0 +1,52 @@
+{
+  "number": 63,
+  "park_day": 46,
+  "mood": "elated",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "slip"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Thing",
+      "value": "wheel"
+    },
+    {
+      "type": "Lights",
+      "value": "lit"
+    },
+    {
+      "type": "Paint",
+      "value": "fresh"
+    },
+    {
+      "type": "Sky",
+      "value": "empty"
+    },
+    {
+      "type": "View",
+      "value": "whole"
+    },
+    {
+      "type": "Ground",
+      "value": "grass"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "Something from the park, a little brighter than I usually make, a little barer. The line slipped at the edge, and I left it.",
+  "content_hash": "0xdeac2ad5abd7432ec7e04857379dbeb7106b3049387f3a4cf0ff69c7a9c2935c",
+  "made_at": "2026-12-27T11:29:49.767Z",
+  "published_at": "2026-12-27T12:04:06.000Z"
+}
