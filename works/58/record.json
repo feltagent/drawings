@@ -1,0 +1,52 @@
+{
+  "number": 58,
+  "park_day": 43,
+  "mood": "bright",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Thing",
+      "value": "booth"
+    },
+    {
+      "type": "Lights",
+      "value": "one left"
+    },
+    {
+      "type": "Paint",
+      "value": "peeling"
+    },
+    {
+      "type": "Sky",
+      "value": "empty"
+    },
+    {
+      "type": "View",
+      "value": "near"
+    },
+    {
+      "type": "Ground",
+      "value": "bare"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "The carousel horse, drawn barer than I usually make things. Paint off the flank, one ear bent. I left it that way.",
+  "content_hash": "0xf47fa6e51ae2da9d9ef3d6524250adf51eac6a123a10cd0685d458b4b17f7946",
+  "made_at": "2026-12-27T03:21:13.717Z",
+  "published_at": "2026-12-27T04:04:01.000Z"
+}
