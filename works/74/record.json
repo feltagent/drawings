@@ -1,0 +1,76 @@
+{
+  "number": 74,
+  "park_day": 54,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "tear"
+    },
+    {
+      "type": "Paper",
+      "value": "blue-black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "one shut"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "thin"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "tall"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "flat"
+    }
+  ],
+  "line": "A cat's face, barer than I usually make them. It tore at the corner, and I left the tear in.",
+  "content_hash": "0xf5dcb83e132560afb77c184faba09f84e1fc16237ca6a05b6a40b343e94b6e6f",
+  "made_at": "2026-12-28T13:01:38.617Z",
+  "published_at": "2026-12-28T14:04:01.000Z"
+}
