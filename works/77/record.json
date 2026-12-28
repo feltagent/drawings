@@ -1,0 +1,52 @@
+{
+  "number": 77,
+  "park_day": 55,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "blue-black"
+    },
+    {
+      "type": "Thing",
+      "value": "bulbs"
+    },
+    {
+      "type": "Lights",
+      "value": "lit"
+    },
+    {
+      "type": "Paint",
+      "value": "peeling"
+    },
+    {
+      "type": "Sky",
+      "value": "stars"
+    },
+    {
+      "type": "View",
+      "value": "whole"
+    },
+    {
+      "type": "Ground",
+      "value": "grass"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "Sketch of the cold clock tower above the midway, drawn in grey pencil with less detail than usual. The sign shop lamp sits in the corner.",
+  "content_hash": "0x0be1f7bc0edff27f18afc023ad51fac18770afc27b7c5f452ea618a124b40cc0",
+  "made_at": "2026-12-28T16:07:56.417Z",
+  "published_at": "2026-12-28T18:04:01.000Z"
+}
