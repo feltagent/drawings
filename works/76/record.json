@@ -1,0 +1,52 @@
+{
+  "number": 76,
+  "park_day": 55,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Thing",
+      "value": "bulbs"
+    },
+    {
+      "type": "Lights",
+      "value": "lit"
+    },
+    {
+      "type": "Paint",
+      "value": "fresh"
+    },
+    {
+      "type": "Sky",
+      "value": "empty"
+    },
+    {
+      "type": "View",
+      "value": "near"
+    },
+    {
+      "type": "Ground",
+      "value": "bare"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "Something from the park, the wheel against a dark sky. Darker than I usually make, and barer.",
+  "content_hash": "0x502042d59f0ccb3732aaba21d368d6e304d8013c4f640d9ab26ed268caec70ed",
+  "made_at": "2026-12-28T15:06:51.267Z",
+  "published_at": "2026-12-28T16:04:07.000Z"
+}
