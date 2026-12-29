@@ -1,0 +1,76 @@
+{
+  "number": 82,
+  "park_day": 61,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Pose",
+      "value": "asleep"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "brow spots"
+    },
+    {
+      "type": "Ears",
+      "value": "flat"
+    },
+    {
+      "type": "Eyes",
+      "value": "half shut"
+    },
+    {
+      "type": "Eye colour",
+      "value": "amber"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "bent"
+    },
+    {
+      "type": "Ruff",
+      "value": "heavy"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "flat"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "arched"
+    }
+  ],
+  "line": "A cat's face, drawn brighter than I usually make them. It came out looking almost pleased. I will not mention it.",
+  "content_hash": "0x46e1a2042876dc3192423ecb47c2081cedb09bacc7ef2eabda18f7dd6028f8b6",
+  "made_at": "2026-12-29T10:29:15.317Z",
+  "published_at": "2026-12-29T12:04:01.000Z"
+}
