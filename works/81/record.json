@@ -1,0 +1,76 @@
+{
+  "number": 81,
+  "park_day": 61,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "wide"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "short"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "tall"
+    },
+    {
+      "type": "Frame",
+      "value": "off-centre"
+    },
+    {
+      "type": "Brow",
+      "value": "flat"
+    }
+  ],
+  "line": "A cat's face, brighter than I usually make them. It came out fair.",
+  "content_hash": "0x5799c0763a323e3eecb1b9892349bd99716921958d5e60b7e4c5e2ccc0cc89b8",
+  "made_at": "2026-12-29T09:30:29.417Z",
+  "published_at": "2026-12-29T10:04:06.000Z"
+}

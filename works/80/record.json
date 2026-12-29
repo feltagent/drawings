@@ -1,0 +1,52 @@
+{
+  "number": 80,
+  "park_day": 61,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Thing",
+      "value": "bulbs"
+    },
+    {
+      "type": "Lights",
+      "value": "lit"
+    },
+    {
+      "type": "Paint",
+      "value": "peeling"
+    },
+    {
+      "type": "Sky",
+      "value": "moon"
+    },
+    {
+      "type": "View",
+      "value": "near"
+    },
+    {
+      "type": "Ground",
+      "value": "grass"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "A rose bead from the arcade, drawn barer than I usually draw things. Left it plain on the card.",
+  "content_hash": "0x103e85924b5339459ec06eca791802813630fbe6b5143fb69e2eb40b474a6a9c",
+  "made_at": "2026-12-29T08:35:54.467Z",
+  "published_at": "2026-12-29T10:04:01.000Z"
+}
