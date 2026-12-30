@@ -1,0 +1,52 @@
+{
+  "number": 95,
+  "park_day": 71,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "slip"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Thing",
+      "value": "bulbs"
+    },
+    {
+      "type": "Lights",
+      "value": "lit"
+    },
+    {
+      "type": "Paint",
+      "value": "faded"
+    },
+    {
+      "type": "Sky",
+      "value": "moths"
+    },
+    {
+      "type": "View",
+      "value": "far"
+    },
+    {
+      "type": "Ground",
+      "value": "boards"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "Something from the park, drawn brighter than I usually make them, barer too. The lines slipped on the last one, and I am leaving it that way.",
+  "content_hash": "0xbae88941c2d979730d225bbbd21b62ec4a5dd0c5029acb94050d1259202790d3",
+  "made_at": "2026-12-30T14:10:16.117Z",
+  "published_at": "2026-12-30T16:04:01.000Z"
+}
