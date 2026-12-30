@@ -1,0 +1,76 @@
+{
+  "number": 91,
+  "park_day": 68,
+  "mood": "bright",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "tear"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "three-quarter"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "green"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "bent"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "round"
+    },
+    {
+      "type": "Frame",
+      "value": "off-centre"
+    },
+    {
+      "type": "Brow",
+      "value": "one raised"
+    }
+  ],
+  "line": "A cat's face, barer than I usually draw. It tore. I kept it anyway.",
+  "content_hash": "0x6db61d17b80c2bb8301dd5dadd97764bb976ea97e957a2d457e516dfa2da5f20",
+  "made_at": "2026-12-30T07:42:06.267Z",
+  "published_at": "2026-12-30T08:04:01.000Z"
+}
