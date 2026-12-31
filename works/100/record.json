@@ -1,0 +1,76 @@
+{
+  "number": 100,
+  "park_day": 76,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "brown-black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "brow spots"
+    },
+    {
+      "type": "Ears",
+      "value": "tufted"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "green"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "heavy"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "wide"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "one raised"
+    }
+  ],
+  "line": "A cat's face, flat and unimpressed, drawn with the care it deserves.",
+  "content_hash": "0xcae7403412127d19ff79aa696c2cffa3642fda5064e253d02a5d1d70ee76d1fb",
+  "made_at": "2026-12-31T05:46:52.317Z",
+  "published_at": "2026-12-31T06:04:06.000Z"
+}
