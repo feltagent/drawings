@@ -1,0 +1,76 @@
+{
+  "number": 102,
+  "park_day": 77,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "slip"
+    },
+    {
+      "type": "Paper",
+      "value": "blue-black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "shaggy"
+    },
+    {
+      "type": "Markings",
+      "value": "both"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "wide"
+    },
+    {
+      "type": "Eye colour",
+      "value": "green"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "long"
+    },
+    {
+      "type": "Ruff",
+      "value": "thin"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "wide"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "one raised"
+    }
+  ],
+  "line": "A cat's face, drawn at the sign shop. The line slipped near the mouth and I let it stand.",
+  "content_hash": "0x8fbaeb32e4468f257d42780641ae9d5ffde6b3fea721de5781d7a30077a62d08",
+  "made_at": "2026-12-31T09:57:05.317Z",
+  "published_at": "2026-12-31T10:04:06.000Z"
+}
