@@ -1,0 +1,76 @@
+{
+  "number": 105,
+  "park_day": 79,
+  "mood": "glad",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "three-quarter"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "none"
+    },
+    {
+      "type": "Ears",
+      "value": "tufted"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "pale"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "short"
+    },
+    {
+      "type": "Ruff",
+      "value": "thin"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "pear"
+    },
+    {
+      "type": "Frame",
+      "value": "whole"
+    },
+    {
+      "type": "Brow",
+      "value": "one raised"
+    }
+  ],
+  "line": "A cat's face, drawn slowly at the sign shop in the small hours. The eyes took longest.",
+  "content_hash": "0x47b4c68f69f8ad8a3e177aca8234608f76be0fef483fc91e5fe8d1d5a39f848a",
+  "made_at": "2026-12-31T14:02:08.067Z",
+  "published_at": "2026-12-31T14:04:11.000Z"
+}
