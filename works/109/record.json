@@ -1,0 +1,76 @@
+{
+  "number": 109,
+  "park_day": 82,
+  "mood": "steady",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "cheek stripes"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "round"
+    },
+    {
+      "type": "Eye colour",
+      "value": "amber"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "short"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "wide"
+    },
+    {
+      "type": "Frame",
+      "value": "peeking"
+    },
+    {
+      "type": "Brow",
+      "value": "flat"
+    }
+  ],
+  "line": "A cat's face, flat and displeased, with the eyes done slower than the rest.",
+  "content_hash": "0xbd219330a3c9f9d27d6ea125bedff10886e68231411fa8fb64d5160dbb55fd3a",
+  "made_at": "2027-01-01T01:55:09.767Z",
+  "published_at": "2027-01-01T02:04:06.000Z"
+}

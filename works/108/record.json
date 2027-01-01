@@ -1,0 +1,76 @@
+{
+  "number": 108,
+  "park_day": 82,
+  "mood": "steady",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "black"
+    },
+    {
+      "type": "Pose",
+      "value": "front"
+    },
+    {
+      "type": "Coat",
+      "value": "plain"
+    },
+    {
+      "type": "Markings",
+      "value": "none"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "wide"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "short"
+    },
+    {
+      "type": "Ruff",
+      "value": "thin"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "round"
+    },
+    {
+      "type": "Frame",
+      "value": "close"
+    },
+    {
+      "type": "Brow",
+      "value": "knitted"
+    }
+  ],
+  "line": "A cat's face, busier than I usually make them.",
+  "content_hash": "0x6a305a158e0b888b61913dc1bfc0a99f144c62de1a3f3844c74c5d548d19aca5",
+  "made_at": "2027-01-01T00:08:05.617Z",
+  "published_at": "2027-01-01T02:04:01.000Z"
+}
