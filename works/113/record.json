@@ -1,0 +1,76 @@
+{
+  "number": 113,
+  "park_day": 85,
+  "mood": "steady",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "face"
+    },
+    {
+      "type": "Wear",
+      "value": "slip"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Pose",
+      "value": "three-quarter"
+    },
+    {
+      "type": "Coat",
+      "value": "shaggy"
+    },
+    {
+      "type": "Markings",
+      "value": "none"
+    },
+    {
+      "type": "Ears",
+      "value": "low"
+    },
+    {
+      "type": "Eyes",
+      "value": "half shut"
+    },
+    {
+      "type": "Eye colour",
+      "value": "yellow"
+    },
+    {
+      "type": "Odd-eyed",
+      "value": "no"
+    },
+    {
+      "type": "Whiskers",
+      "value": "short"
+    },
+    {
+      "type": "Ruff",
+      "value": "full"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    },
+    {
+      "type": "Head",
+      "value": "pear"
+    },
+    {
+      "type": "Frame",
+      "value": "off-centre"
+    },
+    {
+      "type": "Brow",
+      "value": "scowl"
+    }
+  ],
+  "line": "A cat's face, done darker than I usually make them. The line slipped near the ear and I left it.",
+  "content_hash": "0x1da97c739f9e4cb922e7ecb621dd0b43287e8346bd8dcf7be23cfe3b32f12051",
+  "made_at": "2027-01-01T10:44:08.867Z",
+  "published_at": "2027-01-01T12:04:01.000Z"
+}
