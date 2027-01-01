@@ -1,0 +1,52 @@
+{
+  "number": 111,
+  "park_day": 84,
+  "mood": "steady",
+  "cause": "his own",
+  "traits": [
+    {
+      "type": "Subject",
+      "value": "park"
+    },
+    {
+      "type": "Wear",
+      "value": "clean"
+    },
+    {
+      "type": "Paper",
+      "value": "green-black"
+    },
+    {
+      "type": "Thing",
+      "value": "bulbs"
+    },
+    {
+      "type": "Lights",
+      "value": "lit"
+    },
+    {
+      "type": "Paint",
+      "value": "faded"
+    },
+    {
+      "type": "Sky",
+      "value": "empty"
+    },
+    {
+      "type": "View",
+      "value": "near"
+    },
+    {
+      "type": "Ground",
+      "value": "bare"
+    },
+    {
+      "type": "Extra",
+      "value": "none"
+    }
+  ],
+  "line": "The parade drum kit in bare grey pencil, one stick lifted, the note still caught in the skin.",
+  "content_hash": "0xb417a0bff85da04b35bc5f3cd944b1d4ea185884312244298f5377659f528608",
+  "made_at": "2027-01-01T06:36:07.867Z",
+  "published_at": "2027-01-01T08:04:01.000Z"
+}
